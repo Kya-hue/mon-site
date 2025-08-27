@@ -1,0 +1,315 @@
+body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 650px;
+    background-color: white;
+
+}
+
+.container{
+ display: flex; 
+ justify-content: center;
+ width:900px ; 
+ align-items: center; }
+    
+ 
+
+
+header {
+    width: 62%;
+    height: 6vh;
+    background-color: white;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap:15px;
+    position:fixed;
+    margin-right:50px;
+    padding-left: 15px;
+    box-shadow: 0 4px 4px black;
+    z-index: 1000;
+    border-left: 2px solid white;
+}
+
+.dev{
+    display: flex;
+    justify-content: center;
+    width: 20px;
+    font-size: 20px;
+    color: white;
+    background-color: orangered;
+    font-weight: bold;
+    border-radius: 100%;
+    position: relative;
+    left: 150px;
+}
+
+.main{
+    display: flex;
+    flex-direction: row;
+    width: 1070px;
+    height: 100vh;
+    background-color:beige;
+    gap:4px;
+    margin: 6px;
+   
+}
+
+.global{
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    width: 1070px;
+    height: 100vh;
+}
+
+.promotion{
+    width: 130px;
+    height: 20px;
+    background-color: rgb(241, 216, 183);;
+    color:orangered;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    border-radius: 10px;
+    margin-left: 30px;
+
+
+}
+
+ul{
+    list-style: none;
+    
+}
+
+a{
+    text-decoration:none;
+}
+
+
+.sidebar{
+    width: 20%;
+    height: 97vh;
+    background-color:white;
+    align-items: center;
+    box-shadow: 0px 10px 18px 0px black;
+    
+}
+.content{
+    width: 79%;
+    height: 95vh;
+    background-color:rgb(217, 234, 240);
+    align-items: center;
+    box-shadow: 1px 0px 15px 0px gray;
+    border: 1px solid gray;
+    position: relative;
+    top:15px;
+}
+
+input[type="text"] {
+    width: 200px;
+    height: 20px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding-left: 35px;
+}
+
+.i{
+    width: 150px;
+    height: 70px;
+    background-color: orangered;
+    margin-left: 30px;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: inline-flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    bottom: 45px;
+    color:white;
+    
+}
+
+.card{
+    display:flex;
+    text-align:center;
+    
+}
+.card i{
+    font-size:20px;
+    display:block;
+    position:relative;
+    top:20px;
+    background-color:white;
+    color:orangered;
+    width:25px;
+    height:25px;
+    border-radius:50%;
+
+}
+ .card p{
+    position:relative;
+    top:30px;
+    right:20px;
+
+}
+h1{
+    position:relative;bottom:17px;
+}
+
+.u{
+    width: 240px;
+    height: 150px;
+    background-color: white;
+    margin-left: 15px;
+    display: inline-block;
+    border-radius: 5px;
+    flex-direction: row;
+    align-items: center;
+    margin:10px;
+    box-shadow: 0 6px 8px;
+}
+.promo-card{
+    flex:1;
+    position: relative;
+    bottom: 20px;
+}
+
+.promo-card h3{
+    font-size: 20px;
+    margin: 10px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.promo-card p{
+    font-size: 16px;
+    margin: 5px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.promo-card span{
+    background-color: #e28282;
+    color: red;
+    padding: 2px 5px;
+    border-radius: 5px;
+    font-size: 14px;
+    position: relative;
+    left: 150px;
+    top:8px;
+}
+
+.promo-card a{
+    text-decoration: none;
+    color: orange;
+    font-size: 16px;
+    position: relative;
+    left: 145px;
+    bottom:2px;
+
+}
+.promo-card p2{
+background-color: #ccc;
+    border-radius: 3px;
+    width: 150px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-right: 55px;
+}
+.power-btn {
+   padding-right:15px ;
+    position: relative;
+    left: 155px;
+    top:8px;
+    height:18px;
+    width: 14px;
+    background-color: transparent;
+    border: none;
+    border-radius: 50%;
+    background-color: lightgreen;
+    color:green;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.promo-card i {
+    margin-right: 10px;
+}
+
+.sidebar i{
+    margin-right:10px ;
+}
+.sidebar ul li {
+    margin: 30px;
+    top: 20px;
+    width: 280px;
+    position: relative;
+    right: 60px;
+    padding-right: 0px;
+
+
+}
+.sidebar ul li:hover {
+    color: orangered;
+    font-size: 18px;
+    background-color: rgb(241, 216, 183);
+    width: 170px;
+    height: 30px;
+    padding-left: 12px;
+    padding-top: 10px;
+    border-left: 8px solid orangered;
+    border-radius:5px ;
+    
+}
+.sidebar a {
+    color: black;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    
+    
+}
+.sidebar a:hover{
+    color: orange;
+}
+
+.logout {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+   top: 40px;
+    color: orangered;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.logout:hover {
+    width: 200px;
+    height: 30px;
+    border-radius: 5px;
+    color: red;
+    font-weight: bold;
+    background-color: rosybrown;
+}
+
+.logout i{
+    margin: 10px;
+    padding: 20px;
+}
+.logout a{
+    text-decoration: none;
+    color: red;
+    background-color: rosybrown;
+}
+
+hr{
+    color: gray;
+}

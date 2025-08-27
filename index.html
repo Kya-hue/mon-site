@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+ <div class="global">
+<!----
+      <div class="container">
+            <header>
+            <input type="text" placeholder="Search..." style="position: relative; right: 100px;">
+            <img src="iconederecherche.png" alt="icone" width="15" height="15" style="position: relative; right: 350px;">
+            <img src="notif.svg" alt="cloche" width="20" height="25" style="position: relative; left: 200px;">
+            <p style="position: relative; left: 200px; font-weight: bold;">Mariam Harouna <br>Admin</p>
+            <img src="profil.svg" alt="profil" width="25" height="25" style="position: relative; left: 200px;">
+            </header>
+     </div> --->
+
+        <div class="main">
+            <div class="sidebar">
+            <img src="sonatel.JPG" alt="Logo" style="object-fit: contain; max-width: 100%;height:5vh; margin: 20px; margin-left: 40px;">
+            <div class="promotion"><p>Promotion-2025</p></div> <br>
+            <hr>
+            <nav>
+            <ul>
+                <li><a href="#"> <i class="fas fa-home"></i>Tableau de bord</a></li>
+                <li><a href="#"> <i class="fa-solid fa-folder-open"></i> Promotions</a></li>
+                <li><a href="#"><i class="fa-solid fa-book"></i> Référentiels</a></li>
+                <li><a href="#"><i class="fa-solid fa-users"></i>Apprenants</a></li>
+                <li><a href="#"><i class="fa-regular  fa-file "></i>Gestion des présences</a></li>
+                <li><a href="#"><i class="fa-solid fa-laptop"></i>Kits et Laptops</a></li>
+                <li><a href="#"><i class="fa-solid fa-chart-line"></i>Rapports et Stats</a></li>
+            </ul>
+            </nav>
+            
+ 
+<hr>
+            <a href="#" class="logout">
+            <i class="fa-solid fa-right-from-bracket">Deconnexion</i>
+            </a>
+        </div>
+
+        
+
+<div class="entete">
+    <header>
+            <input type="text" placeholder="Search..." style="position: relative; right: 100px;">
+            <img src="iconederecherche.png" alt="icone" width="15" height="15" style="position: relative; right: 350px;">
+            <img src="notif.svg" alt="cloche" width="20" height="25" style="position: relative; left: 150px;">
+            <span class="dev">M</span>
+            <p style="position: relative; left: 150px; font-weight: bold;">Mariam Harouna <br>Admin</p>
+            </header>
+
+ </div>
+
+        <div class="content">
+
+            <h1 style="font-weight: bold; margin-left: 30px; position:relative;bottom:20px; color: rgb(5, 141, 141); font-size: 50px;">Promotion <span><button style="position: relative;left: 300px;width: 200px;height: 30px; background-color:rgb(5, 141, 141); color:white; border-radius: 5px; border: none;">Ajouter une promotion</button></span></h1>
+            <p style= "margin-left:30px; position: relative; bottom: 50px;">Gérer les promotions de l'école</p>
+           
+
+            <div class="i">
+                <div class="card">
+                    <h1>0</h1>
+                    <p>Apprenants</p> <i class="fa-solid fa-users"></i></div>
+           </div>
+
+            <div class="i"> <div class="card"><h1>5</h1><p>Referentiels</p> <i class="fa-solid fa-book" style="color:white;background-color:orangered;"></i> </div></div>
+            <div class="i">
+                <div class="card">
+                    <h1 style="position:relative;left:10px;">1</h1>
+                    <p1 style="position:relative;top:46px;right:5px;">Promo <span>actives</span></p1> 
+                    <i class="fa-solid fa-check" style="position:relative;right:10px; height:25px; width:30px;bottom:350px;"></i></div>
+            </div>
+            <div class="i">
+                <div class="card">
+                    <h1 style="position:relative;left:10px;">5</h1>
+                    <p>Totales promo</p> <i class="fa-regular fa-folder-open"></i></div>
+            </div>
+
+            <div class="o" style="position: relative; bottom: 20px; display: flex;margin-left:20px; gap:5px;">
+            <input type="text" placeholder="Rechercher une promotion..." style="width: 400px; height: 30px; border-radius: 5px; padding-left: 40px;">
+           <img src="iconederecherche.png" alt="icone" width="15" height="15" style="position: relative; right: 430px; top:10px;">
+            <select name="type" style: style="width:200px;height:33px; border-radius: 5px; border: 1px solid #ccc;">
+                <option value="">Tous</option>
+                <option value="licence">Licence</option>
+                <option value="master">Master</option>
+                <option value="doctorat">Doctorat</option>
+            </select>
+
+            <button style="border-top-left-radius:6px; border-bottom-left-radius: 6px; background-color: orangered; width:60px;  border: 1px solid #ccc">Grille</button>
+            <button style="border-top-right-radius:6px; border-bottom-right-radius:6px; width: 60px; border: 1px solid #ccc;">liste</button>
+            </div>
+       
+     <div class="d" style="margin:10px; position:relative;bottom:20px;">
+        <div class="u">
+            <div class="promo-card">
+            <span class="inactive">Inactive</span>
+            <button class="power-btn" aria-pressed="false" title="active/desactive">
+            <i class="fa-solid fa-power-off"></i>
+            </button>
+             <img src="Imagemontagne.jpg" alt="cds" width="28" height="28" style="position:relative; top:45px; right:75px; border-radius:50% ;">
+           
+            <h3>Promotions 2025</h3>
+           <p> <i class="fa-regular fa-calendar"></i> 04/02/2025 - 04/12/2025<p>
+            <p2><i class="fas fa-users"></i>2 apprenants</p2> <hr>
+            <a href="#">Voir details
+                 <i class="fa-solid fa-angle-right"></i>
+            </a>
+             
+            </div>
+        </div>
+        <div class="u">
+            <div class="promo-card">
+            <span class="inactive">Inactive</span>
+            <button class="power-btn" aria-pressed="false" title="active/desactive">
+            <i class="fa-solid fa-power-off"></i>
+            </button>
+            <img src="Imagemontagne.jpg" alt="cds" width="28" height="28" style="position:relative; top:45px; right:75px; border-radius:50% ;">
+            <h3>Promotions 2017</h3>
+           <p> <i class="fa-regular fa-calendar"></i>  04/02/2017 - 04/12/2017<p>
+            <p2><i class="fas fa-users"></i>0 Apprenants </p2> <hr>
+            <a href="#">Voir details
+                <i class="fa-solid fa-angle-right"></i>
+            </a>
+            </div>
+        </div>
+        <div class="u">
+            <div class="promo-card">
+            <span class="inactive">Inactive</span>
+            <button class="power-btn" aria-pressed="false" title="active/desactive">
+            <i class="fa-solid fa-power-off"></i>
+            </button>
+             <img src="Imagemontagne.jpg" alt="cds" width="28" height="28" style="position:relative; top:45px; right:75px; border-radius:50% ;">
+            <h3>Promotions 2018</h3>
+           <p> <i class="fa-regular fa-calendar"></i> 04/02/2018 - 04/12/2018<p>
+            <p2><i class="fas fa-users"></i>0 apprenants </p2> <hr>
+            <a href="#">Voir details
+                 <i class="fa-solid fa-angle-right"></i>
+            </a>
+             
+            </div>
+        </div><br>
+        <div class="u">
+            <div class="promo-card">
+            <span class="inactive">Inactive</span>
+            <button class="power-btn" aria-pressed="false" title="active/desactive">
+            <i class="fa-solid fa-power-off"></i>
+            </button>
+             <img src="Imagemontagne.jpg" alt="cds" width="28" height="28" style="position:relative; top:45px; right:75px; border-radius:50% ;">
+            <h3>Promotions 2019</h3>
+           <p> <i class="fa-regular fa-calendar"></i> 04/02/2019 - 04/12/2019<p>
+            <p2><i class="fas fa-users"></i>3 apprenants </p2> <hr>
+            <a href="#">Voir details
+                 <i class="fa-solid fa-angle-right"></i>
+            </a>
+            </div>
+        </div>
+        <div class="u">
+            <div class="promo-card">
+            <span class="inactive">Inactive</span>
+            <button class="power-btn" aria-pressed="false" title="active/desactive">
+            <i class="fa-solid fa-power-off"></i>
+            </button>
+             <img src="Imagemontagne.jpg" alt="cds" width="28" height="28" style="position:relative; top:45px; right:75px; border-radius:50% ;">
+           
+            <h3>Promotions 2020</h3>
+           <p> <i class="fa-regular fa-calendar"></i> 04/02/2020 - 04/12/2020<p>
+            <p2><i class="fas fa-users"></i>10 apprenants </p2> <hr>
+            <a href="#">Voir details
+                 <i class="fa-solid fa-angle-right"></i>
+            </a>
+            </div>
+        </div>
+    </div>
+
+     </div>
+ </div>
+
+ </div>
+    
+</body>
+</html>
